@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colorize Visual - Professional Multimedia Partner</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Custom Styles -->
+    <style>
+        /* Hide scrollbar for horizontal scrolling but keep functionality */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;  /* IE and Edge */
+            scrollbar-width: none;  /* Firefox */
+        }
+        
+        /* Smooth transitions for FAQ */
+        .faq-content {
+            transition: max-height 0.3s ease-in-out, opacity 0.3s ease-in-out, padding 0.3s ease-in-out;
+        }
+    </style>
+</head>
+<body class="bg-[#0f172a] text-slate-100 font-sans overflow-x-hidden selection:bg-rose-500 selection:text-white antialiased">
+
+    <!-- BACKGROUND ELEMENTS -->
+    <div class="fixed inset-0 z-0 pointer-events-none overflow-hidden">
+        <div class="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-emerald-500/20 rounded-full blur-[120px]"></div>
+        <div class="absolute bottom-[-10%] right-[-10%] w-[50%] h-[50%] bg-rose-600/20 rounded-full blur-[150px]"></div>
+        <div class="absolute top-[40%] right-[10%] w-[30%] h-[30%] bg-amber-500/10 rounded-full blur-[100px]"></div>
+    </div>
+
+    <!-- NAVBAR -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 bg-transparent py-6">
+        <div class="container mx-auto px-6 md:px-12 flex justify-between items-center">
+            <div class="text-2xl font-black tracking-tighter flex items-center gap-2">
+                <span class="text-white">COLORIZE</span>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-cyan-400">VISUAL</span>
+            </div>
+            <div class="hidden md:flex space-x-8 text-sm font-medium">
+                <a href="#services" class="hover:text-emerald-400 transition-colors">Services</a>
+                <a href="#portfolio" class="hover:text-emerald-400 transition-colors">Events</a>
+                <a href="#pricing" class="hover:text-emerald-400 transition-colors">Pricing</a>
+                <a href="#faq" class="hover:text-emerald-400 transition-colors">FAQ</a>
+            </div>
+            <a href="https://wa.me/62895345902896?text=Halo%20Colorize%20Visual,%20saya%20ingin%20bertanya%20tentang%20layanan%20Anda." target="_blank" rel="noreferrer" class="bg-white text-slate-900 px-6 py-2.5 rounded-full font-bold text-sm hover:bg-emerald-400 hover:text-white transition-all transform hover:scale-105 hidden md:block">
+                Book Now
+            </a>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="relative z-10 pt-32 pb-20 md:pt-48 md:pb-32 container mx-auto px-6 md:px-12 flex flex-col md:flex-row items-center">
+        <div class="w-full md:w-1/2 pr-0 md:pr-12 mb-16 md:mb-0">
+            <div class="inline-block px-4 py-1.5 rounded-full border border-white/20 bg-white/5 backdrop-blur-sm mb-6 text-sm font-medium text-emerald-300">
+                ✨ Professional Multimedia Partner
+            </div>
+            <h1 class="text-5xl md:text-7xl font-black leading-[1.1] mb-6">
+                Make Your Event <br/>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 via-cyan-400 to-indigo-400">
+                    Unforgettable.
+                </span>
+            </h1>
+            <p class="text-lg md:text-xl text-slate-400 mb-10 max-w-lg leading-relaxed">
+                Spesialis penyedia jasa penyewaan alat multimedia, live streaming profesional, dokumentasi video & foto, hingga sound system. Kami memastikan setiap momen berharga Anda terekam dan tersiar dengan sempurna.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4">
+                <a href="https://wa.me/62895345902896?text=Halo%20Colorize%20Visual,%20saya%20ingin%20bertanya%20tentang%20layanan%20Anda." target="_blank" rel="noreferrer" class="flex items-center justify-center gap-2 bg-gradient-to-r from-emerald-500 to-cyan-500 text-white px-8 py-4 rounded-full font-bold text-lg hover:shadow-lg hover:shadow-emerald-500/30 transition-all transform hover:-translate-y-1">
+                    Konsultasi Gratis <i data-lucide="chevron-right" class="w-5 h-5"></i>
+                </a>
+                <a href="#services" class="flex items-center justify-center gap-2 bg-white/5 border border-white/10 text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-white/10 transition-all">
+                    Lihat Layanan <i data-lucide="play-circle" class="w-5 h-5"></i>
+                </a>
+            </div>
+        </div>
+        
+        <!-- ABSTRACT "ILLUSTRATION" AREA -->
+        <div class="w-full md:w-1/2 relative h-[400px] md:h-[600px] flex justify-center items-center">
+            <div class="relative w-full max-w-md aspect-square">
+                <!-- Shapes replacing image -->
+                <div class="absolute inset-0 bg-gradient-to-br from-amber-400 to-rose-500 rounded-[30%_70%_70%_30%/30%_30%_70%_70%] animate-[spin_20s_linear_infinite] opacity-80 mix-blend-screen blur-xl"></div>
+                <div class="absolute inset-4 bg-gradient-to-tr from-cyan-400 to-indigo-500 rounded-[70%_30%_30%_70%/70%_70%_30%_30%] animate-[spin_15s_linear_infinite_reverse] opacity-80 mix-blend-screen"></div>
+                
+                <!-- Floating Cards -->
+                <div class="absolute top-10 -left-10 bg-white/10 backdrop-blur-xl border border-white/20 p-4 rounded-2xl shadow-2xl transform -rotate-6 hover:rotate-0 transition-transform duration-500">
+                    <i data-lucide="camera" class="text-emerald-400 w-10 h-10 mb-2"></i>
+                    <p class="font-bold">4K Documentation</p>
+                </div>
+                <div class="absolute bottom-20 -right-10 bg-white/10 backdrop-blur-xl border border-white/20 p-4 rounded-2xl shadow-2xl transform rotate-12 hover:rotate-0 transition-transform duration-500">
+                    <i data-lucide="monitor-play" class="text-amber-400 w-10 h-10 mb-2"></i>
+                    <p class="font-bold">Live Streaming</p>
+                </div>
+                
+                <!-- Center piece -->
+                <div class="absolute inset-0 m-auto w-48 h-48 bg-[#0f172a] rounded-full border-4 border-slate-800 flex items-center justify-center z-10 shadow-[0_0_50px_rgba(0,0,0,0.5)]">
+                    <i data-lucide="video" class="w-20 h-20 text-white opacity-80" stroke-width="1"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CLIENTS LOGO MARQUEE -->
+    <section class="border-y border-white/5 bg-white/5 py-8 relative z-10 overflow-hidden">
+        <div class="container mx-auto px-6">
+            <p class="text-center text-sm font-bold text-slate-500 uppercase tracking-widest mb-6">Dipercaya Oleh Berbagai Institusi & EO</p>
+            <div class="flex flex-wrap justify-center items-center gap-12 md:gap-24 opacity-60 grayscale hover:grayscale-0 transition-all duration-500">
+                <h3 class="text-xl md:text-2xl font-black font-serif">SURABAYA INTERCULTURAL SCHOOL</h3>
+                <h3 class="text-xl md:text-2xl font-black tracking-widest">SME</h3>
+                <h3 class="text-xl md:text-2xl font-black italic">GSJS</h3>
+                <h3 class="text-xl md:text-2xl font-black border-2 border-current px-2">TOP EO</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="services" class="py-24 relative z-10 container mx-auto px-6 md:px-12">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl md:text-5xl font-black mb-4">Layanan Kami</h2>
+            <p class="text-slate-400 max-w-2xl mx-auto">Solusi lengkap untuk segala kebutuhan visual dan audio acara Anda.</p>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            
+            <div class="group p-8 rounded-3xl bg-white/5 border border-white/10 hover:bg-white/10 transition-all duration-300 hover:-translate-y-2">
+                <div class="w-14 h-14 rounded-2xl flex items-center justify-center mb-6 bg-emerald-500/20 text-emerald-400 group-hover:scale-110 transition-transform">
+                    <i data-lucide="monitor-play" class="w-7 h-7"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Live Streaming</h3>
+                <p class="text-slate-400 leading-relaxed">Siaran langsung multi-kamera untuk event virtual atau hybrid dengan kualitas broadcast.</p>
+            </div>
+
+            <div class="group p-8 rounded-3xl bg-white/5 border border-white/10 hover:bg-white/10 transition-all duration-300 hover:-translate-y-2">
+                <div class="w-14 h-14 rounded-2xl flex items-center justify-center mb-6 bg-cyan-500/20 text-cyan-400 group-hover:scale-110 transition-transform">
+                    <i data-lucide="video" class="w-7 h-7"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Video Dokumentasi</h3>
+                <p class="text-slate-400 leading-relaxed">Rekam momen penting Anda dengan sinematografi menawan dan editing profesional.</p>
+            </div>
+
+            <div class="group p-8 rounded-3xl bg-white/5 border border-white/10 hover:bg-white/10 transition-all duration-300 hover:-translate-y-2">
+                <div class="w-14 h-14 rounded-2xl flex items-center justify-center mb-6 bg-amber-500/20 text-amber-400 group-hover:scale-110 transition-transform">
+                    <i data-lucide="camera" class="w-7 h-7"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Persewaan Multimedia</h3>
+                <p class="text-slate-400 leading-relaxed">Sewa LED Screen, TV Plasma, Proyektor, hingga perlengkapan kamera mutakhir.</p>
+            </div>
+
+            <div class="group p-8 rounded-3xl bg-white/5 border border-white/10 hover:bg-white/10 transition-all duration-300 hover:-translate-y-2">
+                <div class="w-14 h-14 rounded-2xl flex items-center justify-center mb-6 bg-rose-500/20 text-rose-400 group-hover:scale-110 transition-transform">
+                    <i data-lucide="speaker" class="w-7 h-7"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Sound System</h3>
+                <p class="text-slate-400 leading-relaxed">Tata suara jernih dan menggelegar untuk skala ruang rapat hingga panggung besar.</p>
+            </div>
+
+            <div class="group p-8 rounded-3xl bg-white/5 border border-white/10 hover:bg-white/10 transition-all duration-300 hover:-translate-y-2">
+                <div class="w-14 h-14 rounded-2xl flex items-center justify-center mb-6 bg-indigo-500/20 text-indigo-400 group-hover:scale-110 transition-transform">
+                    <i data-lucide="party-popper" class="w-7 h-7"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Event Production</h3>
+                <p class="text-slate-400 leading-relaxed">Dukungan teknis penuh untuk kelancaran presentasi dan pertunjukan panggung Anda.</p>
+            </div>
+            
+            <!-- Custom CTA Card inside grid -->
+            <div class="p-8 rounded-3xl bg-gradient-to-br from-emerald-500 to-cyan-600 border border-emerald-400/30 flex flex-col justify-center items-start">
+                <h3 class="text-2xl font-bold mb-4 text-white">Butuh solusi custom?</h3>
+                <p class="text-emerald-50 mb-6">Ceritakan konsep acara Anda, kami siapkan setup alat terbaik.</p>
+                <a href="https://wa.me/62895345902896?text=Halo%20Colorize%20Visual,%20saya%20ingin%20bertanya%20tentang%20layanan%20Anda." target="_blank" rel="noreferrer" class="bg-white text-emerald-900 px-6 py-2 rounded-full font-bold text-sm hover:shadow-lg transition-all">
+                    Hubungi Kami
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section class="py-24 bg-[#0a0f1d] relative z-10">
+        <div class="container mx-auto px-6 md:px-12">
+            <div class="flex flex-col lg:flex-row items-center gap-16">
+                <div class="w-full lg:w-1/2">
+                    <h2 class="text-4xl md:text-5xl font-black mb-6">Kenapa Harus <br/><span class="text-emerald-400">Colorize Visual?</span></h2>
+                    <p class="text-slate-400 text-lg mb-8">Kami tidak hanya menyewakan alat, kami memberikan 'Peace of Mind' bagi penyelenggara acara. Duduk tenang, biarkan tim kami yang mengurus hal teknis.</p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex gap-4">
+                            <div class="mt-1 w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center flex-shrink-0 text-cyan-400">
+                                <i data-lucide="star" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold mb-1">Kualitas Premium</h4>
+                                <p class="text-slate-500">Menggunakan equipment standar industri (Sony, Blackmagic, Midas, dll).</p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4">
+                            <div class="mt-1 w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center flex-shrink-0 text-cyan-400">
+                                <i data-lucide="zap" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold mb-1">Tim Cekatan</h4>
+                                <p class="text-slate-500">Kru berpengalaman, responsif, dan siap menghadapi dinamika lapangan.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4">
+                            <div class="mt-1 w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center flex-shrink-0 text-cyan-400">
+                                <i data-lucide="shield-check" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold mb-1">Bebas Khawatir</h4>
+                                <p class="text-slate-500">Sistem backup yang andal untuk meminimalisir kendala teknis saat acara.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="w-full lg:w-1/2">
+                    <div class="relative rounded-3xl overflow-hidden aspect-video border border-white/10 bg-slate-800">
+                        <div class="absolute inset-0 bg-gradient-to-tr from-slate-900 to-slate-800 flex items-center justify-center">
+                            <div class="text-center">
+                                <i data-lucide="camera" class="mx-auto text-slate-600 mb-4 w-16 h-16"></i>
+                                <p class="font-mono text-slate-500">BEHIND THE SCENES</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LATEST EVENTS (PORTFOLIO) -->
+    <section id="portfolio" class="py-24 relative z-10 container mx-auto px-6 md:px-12">
+        <div class="flex justify-between items-end mb-12">
+            <div>
+                <h2 class="text-4xl md:text-5xl font-black mb-4">Latest Events</h2>
+                <p class="text-slate-400">Sebagian kecil dari momen yang telah kami abadikan.</p>
+            </div>
+            <a href="https://instagram.com/colorizevisual" target="_blank" rel="noreferrer" class="hidden md:flex items-center gap-2 text-emerald-400 hover:text-emerald-300 font-bold">
+                Lihat IG Kami <i data-lucide="instagram" class="w-4 h-4"></i>
+            </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+            <div class="group relative aspect-[4/3] rounded-2xl overflow-hidden bg-indigo-900">
+                <div class="absolute inset-0 bg-gradient-to-t from-[#0f172a] via-transparent to-transparent opacity-80 z-10"></div>
+                <div class="absolute bottom-0 left-0 p-6 z-20 transform translate-y-4 group-hover:translate-y-0 transition-transform">
+                    <p class="text-emerald-400 text-sm font-bold mb-1">Corporate Event</p>
+                    <h3 class="text-xl font-bold">Annual Meeting SME 2025</h3>
+                </div>
+            </div>
+            
+            <div class="group relative aspect-[4/3] rounded-2xl overflow-hidden bg-rose-900 lg:col-span-2">
+                <div class="absolute inset-0 bg-gradient-to-t from-[#0f172a] via-transparent to-transparent opacity-80 z-10"></div>
+                <div class="absolute bottom-0 left-0 p-6 z-20 transform translate-y-4 group-hover:translate-y-0 transition-transform">
+                    <p class="text-amber-400 text-sm font-bold mb-1">Live Concert</p>
+                    <h3 class="text-2xl font-bold">GSJS Youth Festival</h3>
+                </div>
+            </div>
+
+            <div class="group relative aspect-[4/3] rounded-2xl overflow-hidden bg-emerald-900 lg:col-span-2">
+                <div class="absolute inset-0 bg-gradient-to-t from-[#0f172a] via-transparent to-transparent opacity-80 z-10"></div>
+                <div class="absolute bottom-0 left-0 p-6 z-20 transform translate-y-4 group-hover:translate-y-0 transition-transform">
+                    <p class="text-cyan-400 text-sm font-bold mb-1">Education</p>
+                    <h3 class="text-2xl font-bold">Surabaya Intercultural School Graduation</h3>
+                </div>
+            </div>
+
+            <div class="group relative aspect-[4/3] rounded-2xl overflow-hidden bg-amber-900">
+                <div class="absolute inset-0 bg-gradient-to-t from-[#0f172a] via-transparent to-transparent opacity-80 z-10"></div>
+                <div class="absolute bottom-0 left-0 p-6 z-20 transform translate-y-4 group-hover:translate-y-0 transition-transform">
+                    <p class="text-rose-400 text-sm font-bold mb-1">Wedding</p>
+                    <h3 class="text-xl font-bold">Intimate Wedding Documentation</h3>
+                </div>
+            </div>
+        </div>
+        <div class="mt-8 text-center md:hidden">
+            <a href="https://instagram.com/colorizevisual" target="_blank" rel="noreferrer" class="inline-flex items-center gap-2 text-emerald-400 font-bold border border-emerald-400/50 px-6 py-3 rounded-full">
+                Follow Instagram Kami <i data-lucide="instagram" class="w-4 h-4"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- PRICELIST (HORIZONTAL SCROLL) -->
+    <section id="pricing" class="py-24 bg-[#0a0f1d] relative z-10">
+        <div class="container mx-auto px-6 md:px-12 mb-12">
+            <h2 class="text-4xl md:text-5xl font-black mb-4">Pricelist Paket</h2>
+            <p class="text-slate-400">Transparan, fleksibel, menyesuaikan skala acara Anda.</p>
+        </div>
+
+        <div class="flex overflow-x-auto gap-6 snap-x snap-mandatory px-6 md:px-12 pb-12 no-scrollbar">
+            
+            <!-- Card 1 -->
+            <div class="snap-center shrink-0 w-[300px] md:w-[350px] p-8 rounded-3xl bg-[#0f172a] border border-white/10 hover:border-emerald-500/50 transition-colors flex flex-col relative">
+                <h3 class="text-2xl font-bold mb-2">Basic Doc</h3>
+                <p class="text-slate-400 text-sm mb-6">Cocok untuk acara kecil / dokumentasi internal.</p>
+                <div class="mb-8">
+                    <span class="text-sm text-slate-500">Mulai dari</span>
+                    <div class="text-4xl font-black text-emerald-400">Rp 1 Juta</div>
+                </div>
+                <ul class="space-y-3 mb-8 flex-grow">
+                    <li class="flex items-center gap-2 text-sm text-slate-300">
+                        <svg class="w-5 h-5 text-emerald-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg> 
+                        1 Kamera Profesional
+                    </li>
+                    <li class="flex items-center gap-2 text-sm text-slate-300">
+                        <svg class="w-5 h-5 text-emerald-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg> 
+                        1 Videografer / Fotografer
+                    </li>
+                    <li class="flex items-center gap-2 text-sm text-slate-300">
+                        <svg class="w-5 h-5 text-emerald-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg> 
+                        Durasi max 4 Jam
+                    </li>
+                    <li class="flex items-center gap-2 text-sm text-slate-300">
+                        <svg class="w-5 h-5 text-emerald-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg> 
+                        Edit Highlight Video (1 mnt)
+                    </li>
+                    <li class="flex items-center gap-2 text-sm text-slate-300">
+                        <svg class="w-5 h-5 text-emerald-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg> 
+                        Softcopy File Master
+                    </li>
+                </ul>
+                <a href="https://wa.me/62895345902896" target="_blank" rel="noreferrer" class="w-full text-center bg-white/10 hover:bg-emerald-500 text-white py-3 rounded-xl font-bold transition-colors">
+                    Pilih Paket
+                </a>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="snap-center shrink-0 w-[300px] md:w-[350px] p-8 rounded-3xl bg-gradient-to-b from-[#1a2b4c] to-[#0f172a] border border-cyan-500/50 relative flex flex-col">
+                <div class="absolute top-0 right-8 transform -translate-y-1/2 bg-cyan-500 text-[#0f172a] px-3 py-1 rounded-full text-xs font-black tracking-wide">
+                    MOST POPULAR
+                </div>
+                <h3 class="text-2xl font-bold mb-2">Live Stream Standar</h3>
+                <p class="text-slate-400 text-sm mb-6">Pilihan tepat untuk webinar, akad nikah, atau talkshow.</p>
+                <div class="mb-8">
+                    <span class="text-sm text-slate-500">Mulai dari</span>
+                    <div class="text-4xl font-black text-cyan-400">Rp 3.5 Juta</div>
+                </div>
+                <ul class="space-y-3 mb-8 flex-grow">
+                    <li class="flex items-center gap-2 text-sm text-slate-300">
+                        <svg class="w-5 h-5 text-emerald-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg> 
+                        2 Kamera Mirrorless
+                    </li>
+                    <li class="flex items-center gap-2 text-sm text-slate-300">
+                        <svg class="w-5 h-5 text-emerald-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg> 
+                        1 Set Switcher & Laptop
+                    </li>
+                    <li class="flex items-center gap-2 text-sm text-slate-300">
+                        <svg class="w-5 h-5 text-emerald-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg> 
+                        2 Kru Operator
+                    </li>
+                    <li class="flex items-center gap-2 text-sm text-slate-300">
+                        <svg class="w-5 h-5 text-emerald-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg> 
+                        Overlay Graphic Standar
+                    </li>
+                    <li class="flex items-center gap-2 text-sm text-slate-300">
+                        <svg class="w-5 h-5 text-emerald-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg> 
+                        Stream ke 1 Platform (YT/Zoom)
+                    </li>
+                </ul>
+                <a href="https://wa.me/62895345902896" target="_blank" rel="noreferrer" class="w-full text-center bg-cyan-500 hover:bg-cyan-400 text-[#0f172a] py-3 rounded-xl font-bold transition-colors shadow-lg shadow-cyan-500/20">
+                    Pilih Paket
+                </a>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="snap-center shrink-0 w-[300px] md:w-[350px] p-8 rounded-3xl bg-[#0f172a] border border-white/10 hover:border-amber-500/50 transition-colors flex flex-col">
+                <h3 class="text-2xl font-bold mb-2">Pro Multi-Cam</h3>
+                <p class="text-slate-400 text-sm mb-6">Untuk konser, konferensi besar, dan acara premium.</p>
+                <div class="mb-8">
+                    <span class="text-sm text-slate-500">Mulai dari</span>
+                    <div class="text-4xl font-black text-amber-400">Hubungi Kami</div>
+                </div>
+                <ul class="space-y-3 mb-8 flex-grow">
+                    <li class="flex items-center gap-2 text-sm text-slate-300">
+                        <svg class="w-5 h-5 text-emerald-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg> 
+                        3-4 Kamera Profesional
+                    </li>
+                    <li class="flex items-center gap-2 text-sm text-slate-300">
+                        <svg class="w-5 h-5 text-emerald-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg> 
+                        Broadcast Switcher System
+                    </li>
+                    <li class="flex items-center gap-2 text-sm text-slate-300">
+                        <svg class="w-5 h-5 text-emerald-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg> 
+                        Intercom System Kru
+                    </li>
+                    <li class="flex items-center gap-2 text-sm text-slate-300">
+                        <svg class="w-5 h-5 text-emerald-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg> 
+                        Custom Motion Graphics
+                    </li>
+                    <li class="flex items-center gap-2 text-sm text-slate-300">
+                        <svg class="w-5 h-5 text-emerald-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg> 
+                        Opsi LED Screen & Sound
+                    </li>
+                </ul>
+                <a href="https://wa.me/62895345902896" target="_blank" rel="noreferrer" class="w-full text-center bg-white/10 hover:bg-amber-500 text-white py-3 rounded-xl font-bold transition-colors">
+                    Konsultasi Pro
+                </a>
+            </div>
+            
+            <!-- Card 4 -->
+            <div class="snap-center shrink-0 w-[300px] md:w-[350px] p-8 rounded-3xl bg-[#0f172a] border border-white/10 hover:border-rose-500/50 transition-colors flex flex-col">
+                <h3 class="text-2xl font-bold mb-2">Sewa Alat (Dry Rent)</h3>
+                <p class="text-slate-400 text-sm mb-6">Butuh tambahan alat saja? Kami sediakan unit berkualitas.</p>
+                <div class="mb-8">
+                    <span class="text-sm text-slate-500">Sewa Harian</span>
+                    <div class="text-3xl font-black text-rose-400">Pricelist Tersedia</div>
+                </div>
+                <ul class="space-y-3 mb-8 flex-grow">
+                    <li class="flex items-center gap-2 text-sm text-slate-300">
+                        <svg class="w-5 h-5 text-emerald-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg> 
+                        TV Plasma / LED Display
+                    </li>
+                    <li class="flex items-center gap-2 text-sm text-slate-300">
+                        <svg class="w-5 h-5 text-emerald-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg> 
+                        Sound System Portable
+                    </li>
+                    <li class="flex items-center gap-2 text-sm text-slate-300">
+                        <svg class="w-5 h-5 text-emerald-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg> 
+                        Clip-on / Mic Wireless
+                    </li>
+                    <li class="flex items-center gap-2 text-sm text-slate-300">
+                        <svg class="w-5 h-5 text-emerald-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg> 
+                        Lighting Standar
+                    </li>
+                </ul>
+                <a href="https://wa.me/62895345902896" target="_blank" rel="noreferrer" class="w-full text-center bg-white/10 hover:bg-rose-500 text-white py-3 rounded-xl font-bold transition-colors">
+                    Minta Katalog Harga
+                </a>
+            </div>
+
+        </div>
+        
+        <div class="flex justify-center mt-4 md:hidden text-slate-500 text-sm items-center gap-2">
+            <span>Geser untuk melihat paket lainnya</span>
+            <div class="w-8 h-[1px] bg-slate-500"></div>
+            <i data-lucide="chevron-right" class="w-4 h-4"></i>
+        </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section id="faq" class="py-24 relative z-10 container mx-auto px-6 md:px-12 max-w-4xl">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl md:text-5xl font-black mb-4">Pertanyaan Seputar <br/>Layanan Kami</h2>
+        </div>
+
+        <div class="space-y-4">
+            <!-- FAQ 1 -->
+            <div class="bg-white/5 border border-white/10 rounded-2xl overflow-hidden transition-all duration-300">
+                <button onclick="toggleFaq(1)" class="w-full px-6 py-5 text-left flex justify-between items-center focus:outline-none">
+                    <span class="font-bold text-lg">Berapa lama proses booking layanan?</span>
+                    <i id="faq-icon-1" data-lucide="chevron-down" class="faq-icon transform transition-transform duration-300 text-slate-400"></i>
+                </button>
+                <div id="faq-content-1" class="faq-content px-6 overflow-hidden max-h-0 opacity-0">
+                    <p class="text-slate-400">Kami menyarankan untuk booking minimal H-7 acara untuk memastikan ketersediaan tim dan alat. Namun, untuk kebutuhan mendesak, silakan hubungi kami untuk cek jadwal.</p>
+                </div>
+            </div>
+
+            <!-- FAQ 2 -->
+            <div class="bg-white/5 border border-white/10 rounded-2xl overflow-hidden transition-all duration-300">
+                <button onclick="toggleFaq(2)" class="w-full px-6 py-5 text-left flex justify-between items-center focus:outline-none">
+                    <span class="font-bold text-lg">Apakah harga sudah termasuk kru/operator?</span>
+                    <i id="faq-icon-2" data-lucide="chevron-down" class="faq-icon transform transition-transform duration-300 text-slate-400"></i>
+                </button>
+                <div id="faq-content-2" class="faq-content px-6 overflow-hidden max-h-0 opacity-0">
+                    <p class="text-slate-400">Ya, sebagian besar paket kami sudah termasuk operator profesional. Untuk persewaan alat saja tanpa operator (dry rent), berlaku syarat dan ketentuan khusus.</p>
+                </div>
+            </div>
+
+            <!-- FAQ 3 -->
+            <div class="bg-white/5 border border-white/10 rounded-2xl overflow-hidden transition-all duration-300">
+                <button onclick="toggleFaq(3)" class="w-full px-6 py-5 text-left flex justify-between items-center focus:outline-none">
+                    <span class="font-bold text-lg">Bagaimana sistem pembayarannya?</span>
+                    <i id="faq-icon-3" data-lucide="chevron-down" class="faq-icon transform transition-transform duration-300 text-slate-400"></i>
+                </button>
+                <div id="faq-content-3" class="faq-content px-6 overflow-hidden max-h-0 opacity-0">
+                    <p class="text-slate-400">DP sebesar 50% untuk mengamankan tanggal, dan pelunasan dilakukan maksimal H-1 acara.</p>
+                </div>
+            </div>
+
+            <!-- FAQ 4 -->
+            <div class="bg-white/5 border border-white/10 rounded-2xl overflow-hidden transition-all duration-300">
+                <button onclick="toggleFaq(4)" class="w-full px-6 py-5 text-left flex justify-between items-center focus:outline-none">
+                    <span class="font-bold text-lg">Bisa cover acara di luar kota?</span>
+                    <i id="faq-icon-4" data-lucide="chevron-down" class="faq-icon transform transition-transform duration-300 text-slate-400"></i>
+                </button>
+                <div id="faq-content-4" class="faq-content px-6 overflow-hidden max-h-0 opacity-0">
+                    <p class="text-slate-400">Tentu! Kami berbasis di Surabaya, namun siap melayani kebutuhan event Anda di berbagai kota dengan tambahan biaya akomodasi.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT CTA SECTION -->
+    <section class="py-20 relative z-10">
+        <div class="container mx-auto px-6 md:px-12">
+            <div class="bg-gradient-to-r from-emerald-600 to-cyan-600 rounded-[3rem] p-10 md:p-16 text-center shadow-2xl relative overflow-hidden">
+                <div class="absolute top-[-20%] left-[-10%] w-64 h-64 bg-white/10 rounded-full blur-2xl"></div>
+                <div class="absolute bottom-[-20%] right-[-10%] w-80 h-80 bg-black/10 rounded-full blur-2xl"></div>
+                
+                <div class="relative z-10">
+                    <h2 class="text-3xl md:text-5xl font-black text-white mb-6">Siap Berkolaborasi?</h2>
+                    <p class="text-emerald-50 text-lg md:text-xl mb-10 max-w-2xl mx-auto">
+                        Jangan ragu untuk berdiskusi dengan kami. Beritahu kami kebutuhan acara Anda, dan mari buat proposal penawaran terbaik.
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                        <a href="https://wa.me/62895345902896" target="_blank" rel="noreferrer" class="flex items-center gap-3 bg-[#25D366] text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-[#1ebd5a] transition-all shadow-lg hover:shadow-[#25D366]/50 transform hover:-translate-y-1 w-full sm:w-auto justify-center">
+                            <i data-lucide="message-circle" class="w-6 h-6"></i> Hubungi via WhatsApp
+                        </a>
+                        <p class="text-white/80 font-mono mt-4 sm:mt-0 sm:ml-4">
+                            Atau simpan nomor: <br class="sm:hidden"/>
+                            <b class="text-white">0895-3459-02896</b>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOCIAL MEDIA & OTHER PRODUCTS -->
+    <section class="py-12 border-t border-white/10 bg-[#080c17] relative z-10">
+        <div class="container mx-auto px-6 md:px-12 flex flex-col md:flex-row justify-between items-center gap-8">
+            
+            <!-- Socials -->
+            <div class="text-center md:text-left">
+                <h4 class="font-bold mb-4 text-slate-300">Temukan Kami di Sosial Media</h4>
+                <div class="flex justify-center md:justify-start gap-4">
+                    <a href="https://instagram.com/colorizevisual" target="_blank" rel="noreferrer" class="bg-white/5 hover:bg-rose-500/20 hover:text-rose-400 p-3 rounded-full transition-colors flex items-center gap-2">
+                        <i data-lucide="instagram" class="w-5 h-5"></i> <span class="text-sm font-medium pr-2">@colorizevisual</span>
+                    </a>
+                    <a href="https://tiktok.com/@colorizevisual" target="_blank" rel="noreferrer" class="bg-white/5 hover:bg-cyan-500/20 hover:text-cyan-400 p-3 rounded-full transition-colors flex items-center gap-2">
+                        <svg viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5">
+                            <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.6c.29 0 .57.04.83.12V9.39a6.33 6.33 0 0 0-4.6 6.1 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.25-6.34V9.66a8.23 8.23 0 0 0 4.29 1.2v-3.43a4.85 4.85 0 0 1-3-.74z"/>
+                        </svg>
+                        <span class="text-sm font-medium pr-2">TikTok</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Other Products Section -->
+            <div class="text-center md:text-right bg-white/5 p-6 rounded-2xl border border-white/5 flex-grow max-w-lg">
+                <h4 class="text-xs font-black text-slate-500 uppercase tracking-widest mb-3">Eksplorasi Karya Saya Lainnya</h4>
+                <div class="flex flex-col sm:flex-row justify-center md:justify-end gap-3 text-sm">
+                    <a href="https://vjmrtim.my.id" target="_blank" rel="noreferrer" class="flex items-center justify-center gap-1.5 hover:text-emerald-400 transition-colors">
+                        <i data-lucide="external-link" class="w-3.5 h-3.5"></i> vjmrtim.my.id
+                    </a>
+                    <span class="hidden sm:inline text-slate-600">|</span>
+                    <span class="text-slate-400 text-xs sm:text-sm">Proudly present my SaaS:</span>
+                    <a href="https://kiraserve.com" target="_blank" rel="noreferrer" class="flex items-center justify-center gap-1.5 hover:text-cyan-400 transition-colors font-bold">
+                        kiraserve.com
+                    </a>
+                    <span class="hidden sm:inline text-slate-600">&</span>
+                    <a href="https://kira.my.id" target="_blank" rel="noreferrer" class="flex items-center justify-center gap-1.5 hover:text-cyan-400 transition-colors font-bold">
+                        kira.my.id
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-[#05080f] py-8 text-center border-t border-white/5 relative z-10">
+        <div class="container mx-auto px-6 text-slate-500 text-sm">
+            <p>Powered by <span class="font-bold text-slate-300">C Visual</span></p>
+            <p class="mt-1">&copy; All right reserved 2026</p>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT FOR INTERACTIVITY -->
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Navbar Scroll Effect
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('bg-[#0f172a]/80', 'backdrop-blur-md', 'border-b', 'border-white/10');
+                navbar.classList.remove('bg-transparent', 'py-6');
+                navbar.classList.add('py-4');
+            } else {
+                navbar.classList.remove('bg-[#0f172a]/80', 'backdrop-blur-md', 'border-b', 'border-white/10', 'py-4');
+                navbar.classList.add('bg-transparent', 'py-6');
+            }
+        });
+
+        // FAQ Accordion Logic
+        function toggleFaq(index) {
+            const content = document.getElementById(`faq-content-${index}`);
+            const icon = document.getElementById(`faq-icon-${index}`);
+            
+            const isCurrentlyOpen = content.classList.contains('max-h-48');
+
+            // Close all FAQs first
+            document.querySelectorAll('.faq-content').forEach(el => {
+                el.classList.remove('max-h-48', 'opacity-100', 'pb-5');
+                el.classList.add('max-h-0', 'opacity-0');
+            });
+            document.querySelectorAll('.faq-icon').forEach(el => {
+                el.classList.remove('rotate-180', 'text-emerald-400');
+                el.classList.add('text-slate-400');
+            });
+
+            // If the clicked one wasn't open, open it
+            if (!isCurrentlyOpen) {
+                content.classList.remove('max-h-0', 'opacity-0');
+                content.classList.add('max-h-48', 'opacity-100', 'pb-5');
+                
+                icon.classList.remove('text-slate-400');
+                icon.classList.add('rotate-180', 'text-emerald-400');
+            }
+        }
+    </script>
+</body>
+</html>
